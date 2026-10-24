@@ -1,7 +1,6 @@
 
 # ESGPT
 
-[![Paper](https://img.shields.io/badge/Paper-EMNLP%202026-blue)](PAPER_URL)
 [![Model](https://img.shields.io/badge/Hugging%20Face-Model-yellow?logo=huggingface)](https://huggingface.co/nowzero/ESGPT)
 [![Datasets](https://img.shields.io/badge/Hugging%20Face-Datasets-yellow?logo=huggingface)](https://huggingface.co/datasets/nowzero/ESGU-Bench)
 [![License](https://img.shields.io/badge/License-Apache%202.0-green)](LICENSE)
@@ -16,11 +15,11 @@ This repository provides the official **ESGU-Bench evaluation code** and informa
 
 ## Availability
 
-The ESGPT model and the ESG-Instruct and ESGU-Bench datasets will be publicly released on Hugging Face after the paper presentation. The Hugging Face repositories will remain private until then.
+The ESGPT model, ESG-Instruct, and ESGU-Bench are publicly available on Hugging Face.
 
 ## 📦 Resources
 
-The following resources will be released on Hugging Face after the paper presentation:
+The following resources are available on Hugging Face:
 
 | Resource | Description | Hugging Face |
 |---|---|---|
@@ -37,8 +36,6 @@ The figure below compares the overall accuracy of different language models on E
 ![Model Performance](assets/model_performance.png)
 
 ## 🚀 Quick Start
-
-The commands below will work after the public release. Users with authorized access to the private Hugging Face repositories can use them before then.
 
 ### Installation
 
