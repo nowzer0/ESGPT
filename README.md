@@ -1,6 +1,7 @@
 
 # ESGPT
 
+[![Paper](https://img.shields.io/badge/Paper-EMNLP%202026-blue)](https://aclanthology.org/2026.emnlp-main.1361.pdf)
 [![Model](https://img.shields.io/badge/Hugging%20Face-Model-yellow?logo=huggingface)](https://huggingface.co/nowzero/ESGPT)
 [![Datasets](https://img.shields.io/badge/Hugging%20Face-Datasets-yellow?logo=huggingface)](https://huggingface.co/datasets/nowzero/ESGU-Bench)
 [![License](https://img.shields.io/badge/License-Apache%202.0-green)](LICENSE)
